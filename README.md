@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Resume Builder
 
-## Getting Started
+An intelligent resume builder powered by Google's Gemini AI. Create professional resumes with AI-generated summaries, multiple templates, and real-time preview.
 
-First, run the development server:
+## ✨ Features
+
+- **AI-Powered Summaries** — Auto-generate professional summaries using Gemini 2.5 Flash
+- **Multiple Templates** — Classic, Modern, and Minimal resume designs
+- **Live Preview** — See changes in real-time as you type
+- **PDF Export** — Download your resume as a professionally formatted PDF
+- **Multi-Section Editor** — Personal info, experience, education, skills, and projects
+- **Responsive Design** — Works seamlessly on desktop and mobile
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4
+- **AI:** Google Gemini 2.5 Flash
+- **State Management:** Zustand
+- **PDF Generation:** @react-pdf/renderer
+- **Animations:** Framer Motion
+- **Forms:** React Hook Form + Zod
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- A Gemini API key ([Get one free](https://aistudio.google.com/apikey))
+
+### Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ai-resume-builder.git
+cd ai-resume-builder
+npm install
+```
+
+### Environment Setup
+
+Create a `.env.local` file in the root directory:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+### Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to start building your resume.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── api/ai/generate/   # Gemini AI API route
+│   ├── editor/             # Resume editor page
+│   ├── layout.tsx          # Root layout
+│   └── page.tsx            # Landing page
+├── components/
+│   ├── editor/             # Editor UI components
+│   ├── forms/              # Section form components
+│   ├── pdf/                # PDF export templates
+│   └── templates/          # Live preview templates
+├── store/                  # Zustand state management
+└── types/                  # TypeScript type definitions
+```
 
-## Learn More
+## 🌐 Deployment
 
-To learn more about Next.js, take a look at the following resources:
+### Deploy on Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Push your code to GitHub
+2. Import the repo on [Vercel](https://vercel.com)
+3. Add `GEMINI_API_KEY` as an environment variable
+4. Deploy!
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📄 License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT

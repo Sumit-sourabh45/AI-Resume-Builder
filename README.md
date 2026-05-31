@@ -1,7 +1,8 @@
 # AI Resume Builder
 
 An intelligent resume builder powered by Google's Gemini AI. Create professional resumes with AI-generated summaries, multiple templates, and real-time preview.
-
+## Website URL
+https://ai-resume-builder-amber-nu.vercel.app
 ## ✨ Features
 
 - **AI-Powered Summaries** — Auto-generate professional summaries using Gemini 2.5 Flash
